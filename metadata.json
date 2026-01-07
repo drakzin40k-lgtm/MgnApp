@@ -1,0 +1,8 @@
+{
+  "name": "MSN FLINK",
+  "description": "Exclusivo aplicativo de chat privado para administradores da FLINK, com autenticação por PIN, design inspirado no WhatsApp iOS e mensagens estilo Instagram Direct.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
